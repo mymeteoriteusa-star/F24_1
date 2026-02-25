@@ -1,0 +1,210 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Антон Артемьев | Метеориты с 2009</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #030405;
+            color: #fff;
+            line-height: 1.5;
+        }
+        
+        /* космический градиент */
+        .hero {
+            background: linear-gradient(145deg, #0b0d10 0%, #1a1f2a 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #2a2f3a;
+        }
+        
+        .hero h1 {
+            font-size: 3em;
+            font-weight: 400;
+            letter-spacing: 2px;
+            color: #fff;
+        }
+        
+        .hero h1 span {
+            color: #c7a758;
+            font-weight: 600;
+        }
+        
+        .hero .year {
+            color: #6c7a8d;
+            font-size: 1.2em;
+            margin-top: 10px;
+            letter-spacing: 3px;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #1e2128;
+            border: 1px solid #c7a75830;
+            color: #c7a758;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.9em;
+            letter-spacing: 0.5px;
+            margin-bottom: 30px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .card {
+            background: #0f1117;
+            border: 1px solid #252a33;
+            border-radius: 24px;
+            padding: 30px 25px;
+            transition: 0.2s;
+        }
+        
+        .card:hover {
+            border-color: #c7a75860;
+            background: #12151c;
+        }
+        
+        .card h3 {
+            color: #c7a758;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .card p {
+            color: #9aa4b3;
+            font-size: 1em;
+        }
+        
+        .meteorite-image {
+            width: 100%;
+            height: 200px;
+            background: #1a1e27;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            border: 1px dashed #c7a75840;
+            color: #5c6a7e;
+            font-size: 0.9em;
+        }
+        
+        .contact-block {
+            background: #0a0c12;
+            border-radius: 40px;
+            padding: 50px;
+            text-align: center;
+            border: 1px solid #2a2f3a;
+            margin: 60px 0 30px;
+        }
+        
+        .contact-block p {
+            color: #c7a758;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+        
+        .contact-links {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .contact-links a {
+            color: #fff;
+            text-decoration: none;
+            border-bottom: 1px dotted #4e5a6b;
+            padding-bottom: 4px;
+            font-size: 1.2em;
+        }
+        
+        .contact-links a:hover {
+            color: #c7a758;
+            border-bottom-color: #c7a758;
+        }
+        
+        .footer {
+            text-align: center;
+            color: #4b5565;
+            padding: 40px 20px;
+            border-top: 1px solid #1a1f28;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2em; }
+            .contact-block { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>АНТОН <span>АРТЕМЬЕВ</span></h1>
+        <div class="year">⚡ METEORITES ⚡</div>
+    </div>
+    
+    <div class="container">
+        <div style="text-align: center;">
+            <span class="badge">С 2009 • ПОЛЕВЫЕ ИССЛЕДОВАНИЯ • КОЛЛЕКЦИЯ</span>
+        </div>
+        
+        <!-- место для фото метеорита -->
+        <div class="meteorite-image" style="height: 240px; background: #12161f;">
+            ⚡ здесь будет фото вашего метеорита ⚡
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>✦ ОСНОВАТЕЛЬ</h3>
+                <p>mymeteorite.ru (2009–2016). Один из первых проектов по продаже метеоритов в России.</p>
+            </div>
+            <div class="card">
+                <h3>✦ ЭКСПЕДИЦИИ</h3>
+                <p>Лапландия (Muonionalusta), поиски челябинского метеорита, работа с геологами ГЕОХИ.</p>
+            </div>
+            <div class="card">
+                <h3>✦ ЛЕКЦИИ</h3>
+                <p>Публичные выступления «В поисках космоса». Живые показы минералов.</p>
+            </div>
+        </div>
+        
+        <div class="contact-block">
+            <p>✧ СВЯЗЬ ✧</p>
+            <div class="contact-links">
+                <a href="#">Email</a>
+                <a href="#">Telegram</a>
+                <a href="#">Instagram*</a>
+            </div>
+            <div style="margin-top: 30px; color: #5f6b7e; font-size: 0.9em;">
+                *Meta признана экстремистской в РФ
+            </div>
+        </div>
+        
+        <div class="footer">
+            Антон Артемьев • Метеориты с 2009 года • 2026
+        </div>
+    </div>
+</body>
+</html>
